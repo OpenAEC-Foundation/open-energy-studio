@@ -555,10 +555,9 @@ async fn api_key_check(
             Value::Null,
         ),
     );
-    response.headers_mut().insert(
-        header::WWW_AUTHENTICATE,
-        HeaderValue::from_static("Bearer"),
-    );
+    response
+        .headers_mut()
+        .insert(header::WWW_AUTHENTICATE, HeaderValue::from_static("Bearer"));
     response
 }
 
@@ -620,7 +619,10 @@ pub fn app_with(config: HttpConfig) -> Router {
         .fallback(not_found)
         .layer(middleware::from_fn(method_not_allowed))
         .layer(DefaultBodyLimit::max(config.body_limit_bytes))
-        .layer(middleware::from_fn_with_state(config.clone(), api_key_check))
+        .layer(middleware::from_fn_with_state(
+            config.clone(),
+            api_key_check,
+        ))
         .layer(middleware::from_fn_with_state(config.clone(), cors))
         .layer(middleware::from_fn_with_state(config.clone(), host_check))
         .layer(middleware::from_fn_with_state(config, log_requests))

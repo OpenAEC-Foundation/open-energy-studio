@@ -822,7 +822,10 @@ async fn energy_by_service_keeps_identity_fields() {
 async fn api_keys_guard_every_route_but_health() {
     let hash = {
         use sha2::{Digest, Sha256};
-        Sha256::digest(b"geheim").iter().map(|b| format!("{b:02x}")).collect::<String>()
+        Sha256::digest(b"geheim")
+            .iter()
+            .map(|b| format!("{b:02x}"))
+            .collect::<String>()
     };
     let config = HttpConfig {
         api_key_hashes: vec![hash],
