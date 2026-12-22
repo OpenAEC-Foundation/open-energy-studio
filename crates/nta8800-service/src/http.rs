@@ -542,7 +542,7 @@ async fn api_key_check(
         .filter(|key| !key.is_empty());
     if let Some(key) = key {
         let hash = sha256_hex(key);
-        if config.api_key_hashes.iter().any(|known| *known == hash) {
+        if config.api_key_hashes.contains(&hash) {
             return next.run(request).await;
         }
     }
