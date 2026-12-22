@@ -107,7 +107,9 @@ fn parse(args: Vec<String>) -> Result<Options, String> {
         .iter()
         .find(|key| key.len() != 64 || !key.bytes().all(|b| b.is_ascii_hexdigit()))
     {
-        return Err(format!("invalid API key hash {bad} (64 hex characters, SHA-256)"));
+        return Err(format!(
+            "invalid API key hash {bad} (64 hex characters, SHA-256)"
+        ));
     }
     // On a loopback address only the loopback names are served (DNS
     // rebinding); extra names come from --allowed-host. On any other
