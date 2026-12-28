@@ -12,7 +12,7 @@
 .calculation-notice svg {
   flex-shrink: 0;
   margin-top: 1px;
-  color: var(--accent);
+  color: var(--theme-accent-tint);
 }
 
 .calculation-notice strong {

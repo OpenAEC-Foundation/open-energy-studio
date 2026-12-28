@@ -56,7 +56,7 @@
 }
 
 .hp-result-highlight .hp-result-value {
-  color: var(--accent);
+  color: var(--theme-accent-tint);
 }
 
 .hp-result-divider {
@@ -294,7 +294,7 @@
   font-size: 11px;
   font-weight: 600;
   font-family: 'JetBrains Mono', monospace;
-  color: var(--accent);
+  color: var(--theme-accent-tint);
   text-transform: uppercase;
   letter-spacing: 0.1em;
   padding: 8px 10px 4px;

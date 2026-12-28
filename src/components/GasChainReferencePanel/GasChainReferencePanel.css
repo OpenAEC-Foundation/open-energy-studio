@@ -24,7 +24,7 @@
 .gas-chain-reference-source dt { color: var(--text-secondary); }
 .gas-chain-reference-source dd { margin: 0; overflow-wrap: anywhere; }
 .gas-chain-reference-result[data-status="compared_fail"] > p:first-child, .gas-chain-reference-result[data-status="invalid_case"] > p:first-child { color: var(--danger); }
-.gas-chain-reference-result[data-status="compared_pass"] > p:first-child { color: var(--accent); }
+.gas-chain-reference-result[data-status="compared_pass"] > p:first-child { color: var(--theme-accent-tint); }
 .gas-chain-reference-table-wrap { overflow-x: auto; }
 .gas-chain-reference table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
 .gas-chain-reference th, .gas-chain-reference td { padding: 0.35rem 0.55rem; border-bottom: 1px solid var(--border); text-align: right; font-size: 11px; }

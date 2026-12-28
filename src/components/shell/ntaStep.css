@@ -47,7 +47,7 @@
 .nta-evidence__label { overflow: hidden; color: var(--fg-2); font-size: var(--fs-sm); text-overflow: ellipsis; white-space: nowrap; }
 .nta-evidence__value { display: inline-flex; align-items: center; gap: 4px; min-width: 0; overflow: hidden; color: var(--fg-2); text-overflow: ellipsis; white-space: nowrap; }
 .nta-evidence__value svg { width: 14px; height: 14px; flex: none; }
-.nta-evidence__list li.filled .nta-evidence__value { color: var(--accent); }
+.nta-evidence__list li.filled .nta-evidence__value { color: var(--theme-accent-tint); }
 .nta-evidence__list li.open .nta-evidence__value { color: var(--warn-text); }
 @media (max-width: 720px) { .nta-evidence__list li { grid-template-columns: minmax(0, 1fr) auto auto; } .nta-evidence__list code { grid-column: 1 / -1; } }
 

@@ -23,19 +23,19 @@ describe('Theme options (SettingsDialog; ThemePicker removed with the ribbon)', 
   });
 
   it('defines System theme with OpenAEC swatches', () => {
-    expect(src).toContain('#36363E');
-    expect(src).toContain('#D97706');
-    expect(src).toContain('#FAFAF9');
+    expect(src).toContain('#1C1917');
+    expect(src).toContain('#F08C0A');
+    expect(src).toContain('#FAF4EA');
   });
 
-  it('defines Dark theme with Deep Forge / Night Build swatches', () => {
-    expect(src).toContain('#2A2A32');
-    expect(src).toContain('#36363E');
+  it('defines Dark theme with warm black swatches', () => {
+    expect(src).toContain('#171412');
+    expect(src).toContain('#1C1917');
   });
 
-  it('defines Light theme with Blueprint White swatches', () => {
-    expect(src).toContain('#FAFAF9');
-    expect(src).toContain('#F5F5F4');
+  it('defines Light theme with sand swatches', () => {
+    expect(src).toContain('#FAF4EA');
+    expect(src).toContain('#F3EADB');
   });
 
   it('does NOT include a Blue theme option', () => {
@@ -62,12 +62,12 @@ describe('SettingsDialog theme options', () => {
   });
 
   it('uses OpenAEC amber swatches', () => {
-    expect(src).toContain('#D97706');
+    expect(src).toContain('#F08C0A');
   });
 
-  it('uses Deep Forge / Night Build dark swatches', () => {
-    expect(src).toContain('#36363E');
-    expect(src).toContain('#2A2A32');
+  it('uses warm black dark swatches', () => {
+    expect(src).toContain('#1C1917');
+    expect(src).toContain('#171412');
   });
 
   it('does NOT reference old blue theme colors', () => {

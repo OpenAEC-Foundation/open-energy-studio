@@ -14,7 +14,7 @@
   --border: #d1d5db;
   --border-light: #e5e7eb;
   background: #ffffff;
-  color: #36363E;
+  color: #1C1917;
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 32px;
@@ -25,7 +25,7 @@
   margin-bottom: 32px;
   padding-bottom: 16px;
   border-bottom: 3px solid transparent;
-  border-image: linear-gradient(90deg, #D97706 0%, #F59E0B 40%, #EA580C 100%) 1;
+  border-image: linear-gradient(90deg, #F08C0A 0%, #FF9F1C 40%, #D97706 100%) 1;
 }
 
 .report-header h1 {
@@ -51,7 +51,7 @@
   font-weight: 700;
   font-family: 'Space Grotesk', system-ui, sans-serif;
   letter-spacing: -0.02em;
-  color: var(--accent);
+  color: var(--theme-accent-tint);
   margin-bottom: 12px;
   padding-bottom: 6px;
   border-bottom: 1px solid var(--border);
@@ -105,7 +105,7 @@
 .report-verification-notice strong { font-size: 13px; }
 .report-verification-notice p { margin: 4px 0 0; font-size: 11px; line-height: 1.45; }
 .report-input-dossier { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; margin: 0 0 24px; }
-.report-input-dossier button { border: 1px solid var(--accent); border-radius: 6px; background: var(--accent); color: white; padding: 8px 12px; font-weight: 600; cursor: pointer; }
+.report-input-dossier button { border: 1px solid var(--accent); border-radius: 6px; background: var(--accent); color: var(--theme-accent-text); padding: 8px 12px; font-weight: 600; cursor: pointer; }
 .report-input-dossier p { margin: 0; color: var(--text-secondary); font-size: 12px; }
 .report-indicative { color: var(--text-secondary) !important; font-weight: 600; }
 .report-source { margin: 0 0 8px; font-size: 11px; color: var(--text-secondary); }

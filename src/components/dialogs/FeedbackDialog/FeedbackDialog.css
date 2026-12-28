@@ -68,7 +68,7 @@
   padding: 8px 10px;
   border-left: 3px solid var(--accent);
   border-radius: 4px;
-  background: var(--accent-subtle, rgba(217, 119, 6, 0.08));
+  background: var(--accent-subtle, rgba(240, 140, 10, 0.08));
   font-size: var(--fs-sm, 12px);
   line-height: 1.5;
   color: var(--text-secondary);
