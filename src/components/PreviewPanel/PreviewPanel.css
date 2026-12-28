@@ -28,7 +28,7 @@
   font-size: 11px;
   font-weight: 600;
   font-family: 'JetBrains Mono', monospace;
-  color: var(--accent);
+  color: var(--theme-accent-tint);
   background: var(--bg-secondary);
   border-bottom: 1px solid var(--border);
   text-transform: uppercase;
@@ -212,7 +212,7 @@
   font-size: 10px;
   font-weight: 500;
   font-family: 'JetBrains Mono', monospace;
-  color: var(--accent);
+  color: var(--theme-accent-tint);
   text-transform: uppercase;
   letter-spacing: 0.1em;
   margin: 10px 0 4px;

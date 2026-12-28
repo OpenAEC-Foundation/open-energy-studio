@@ -74,7 +74,7 @@
   font-size: 11px;
   font-weight: 500;
   font-family: 'JetBrains Mono', monospace;
-  color: var(--accent);
+  color: var(--theme-accent-tint);
   text-transform: uppercase;
   letter-spacing: 0.1em;
   margin: 0 0 8px 0;
@@ -174,7 +174,7 @@
 }
 
 .language-row.active .language-col-code {
-  color: var(--accent);
+  color: var(--theme-accent-tint);
 }
 
 .language-col-name {
@@ -235,7 +235,7 @@
 }
 
 .theme-row.active .theme-row-name {
-  color: var(--accent);
+  color: var(--theme-accent-tint);
 }
 
 .settings-check { display: flex; align-items: center; gap: 8px; font-size: var(--fs-sm); color: var(--fg-1); cursor: pointer; }

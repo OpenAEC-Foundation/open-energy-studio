@@ -12,7 +12,7 @@
   gap: 10px;
 }
 .kernel-audit-header { justify-content: space-between; gap: 14px; }
-.kernel-audit-title > svg { color: var(--accent); flex: none; }
+.kernel-audit-title > svg { color: var(--theme-accent-tint); flex: none; }
 .kernel-audit h3 { margin: 0; font: 700 15px 'Space Grotesk', system-ui, sans-serif; }
 .kernel-audit-header p, .kernel-audit-scope { margin: 3px 0 0; color: var(--text-secondary); font-size: 11px; }
 .kernel-audit-badge { padding: 5px 9px; border: 1px solid var(--border); border-radius: 999px; color: var(--text-secondary); font-size: 10px; white-space: nowrap; }

@@ -3,9 +3,9 @@
    Open Energy Studio Theme Variables
 
    Based on: https://github.com/OpenAEC-Foundation/OpenAEC-style-book
-   Primary:    Construction Amber #D97706
-   Dark bg:    Deep Forge #36363E
-   Light bg:   Blueprint White #FAFAF9
+   Primary:    Orange #F08C0A
+   Dark bg:    Black #1C1917
+   Light bg:   Sand #FAF4EA
    Fonts:      Space Grotesk (headings), Inter (body), JetBrains Mono (code)
    ============================================================ */
 
@@ -24,25 +24,27 @@ input, textarea, [contenteditable="true"] {
 
 :root, [data-theme="dark"] {
   /* Core palette */
-  --bg-dark: #2A2A32;
-  --bg-primary: #36363E;
+  --bg-dark: #171412;
+  --bg-primary: #1C1917;
   --bg-secondary: #38383F; /* F10: Scaffold Gray haalt 4,5:1 (op #3E3E46 4,1:1) */
-  --bg-tertiary: #4A4A52;
-  --bg-elevated: #52525A;
-  --bg-hover: rgba(217, 119, 6, 0.08);
-  --text-primary: #FAFAF9;
-  --text-secondary: #A1A1AA;
-  --text-muted: #A1A1AA; /* F1: 4,7:1 (was #71717A, 2,5:1) */
-  --accent: #D97706;
-  --accent-hover: #EA580C;
-  --accent-subtle: rgba(217, 119, 6, 0.15);
+  --bg-tertiary: #3F3934;
+  --bg-elevated: #5A524B;
+  --bg-hover: rgba(240, 140, 10, 0.08);
+  --text-primary: #EDE4D8;
+  --text-secondary: #ABA298;
+  --text-muted: #ABA298; /* F1: 4,7:1 (was #71717A, 2,5:1) */
+  --accent: #F08C0A;
+  --theme-accent-text: #1C1917;
+  --theme-accent-tint: #FFB547;
+  --accent-hover: #FF9F1C;
+  --accent-subtle: rgba(240, 140, 10, 0.15);
   --success: #16A34A;
   --success-hover: #15803D;
   --warning: #F59E0B;
   --danger: #DC2626;
   --border: rgba(255, 255, 255, 0.08);
   --border-light: rgba(255, 255, 255, 0.12);
-  --border-accent: rgba(217, 119, 6, 0.3);
+  --border-accent: rgba(240, 140, 10, 0.3);
   --energy-green: #16A34A;
   --energy-orange: #F59E0B;
   --energy-red: #DC2626;
@@ -53,27 +55,29 @@ input, textarea, [contenteditable="true"] {
 
 [data-theme="light"] {
   /* Core palette */
-  --bg-dark: #F5F5F4;
-  --bg-primary: #FAFAF9;
-  --bg-secondary: #F5F5F4;
-  --bg-tertiary: #E7E5E4;
-  --bg-elevated: #D6D3D1;
+  --bg-dark: #FAF4EA;
+  --bg-primary: #FAF4EA;
+  --bg-secondary: #FAF4EA;
+  --bg-tertiary: #E6D6BE;
+  --bg-elevated: #E0CFB4;
   --bg-hover: rgba(0, 0, 0, 0.04);
-  --text-primary: #36363E;
-  --text-secondary: #57534E;
+  --text-primary: #1C1917;
+  --text-secondary: #5C534B;
   --text-muted: #6B6560; /* F1: 5,0:1 (was #A1A1AA, 2,5:1) */
-  --accent: #D97706;
-  --accent-hover: #EA580C;
-  --accent-subtle: rgba(217, 119, 6, 0.10);
+  --accent: #F08C0A;
+  --theme-accent-text: #1C1917;
+  --theme-accent-tint: #B45309;
+  --accent-hover: #FF9F1C;
+  --accent-subtle: rgba(240, 140, 10, 0.10);
   --success: #16A34A;
   --success-hover: #15803D;
   --warning: #F59E0B;
   --danger: #DC2626;
-  --border: #E7E5E4;
-  --border-light: #D6D3D1;
-  --border-accent: rgba(217, 119, 6, 0.3);
+  --border: #E6D6BE;
+  --border-light: #E0CFB4;
+  --border-accent: rgba(240, 140, 10, 0.3);
   --energy-green: #16A34A;
-  --energy-orange: #D97706;
+  --energy-orange: #F08C0A;
   --energy-red: #DC2626;
 
 }
@@ -91,6 +95,8 @@ input, textarea, [contenteditable="true"] {
   --text-secondary: #cccccc;
   --text-muted: #999999;
   --accent: #ffff00;
+  --theme-accent-text: #000000;
+  --theme-accent-tint: #ffff00;
   --accent-hover: #ffcc00;
   --accent-subtle: rgba(255, 255, 0, 0.15);
   --success: #00ff00;
@@ -135,7 +141,7 @@ body {
 
 .calculation-input-error {
   padding: 9px 16px;
-  border-left: 4px solid #d97706;
+  border-left: 4px solid #F08C0A;
   background: #fffbeb;
   color: #713f12;
   font-size: 12px;
@@ -213,7 +219,7 @@ body {
 
 @keyframes dialog-bump {
   0% { transform: scale(1); box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5), 0 2px 8px rgba(0, 0, 0, 0.3); }
-  50% { transform: scale(1.01); box-shadow: 0 12px 48px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(217, 119, 6, 0.15), 0 0 60px rgba(0, 0, 0, 0.4); }
+  50% { transform: scale(1.01); box-shadow: 0 12px 48px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(240, 140, 10, 0.15), 0 0 60px rgba(0, 0, 0, 0.4); }
   100% { transform: scale(1); box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5), 0 2px 8px rgba(0, 0, 0, 0.3); }
 }
 
@@ -393,7 +399,7 @@ body {
 .btn-primary {
   background: var(--accent);
   border-color: var(--accent);
-  color: white;
+  color: var(--theme-accent-text);
 }
 
 .btn-primary:hover {

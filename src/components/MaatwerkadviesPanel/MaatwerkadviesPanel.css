@@ -29,4 +29,4 @@
 .mwa-measure-kind { grid-column: span 2; }
 .mwa-measure-kind select { width: 100%; text-overflow: ellipsis; }
 @media (max-width: 720px) { .mwa-measure-kind { grid-column: 1 / -1; } }
-.mwa-template-warnings { margin: 0; padding: 6px 10px 6px 26px; border-left: 3px solid var(--warn-text); background: rgba(245, 158, 11, 0.08); }
+.mwa-template-warnings { margin: 0; padding: 6px 10px 6px 26px; border-left: 3px solid var(--warn-text); background: rgba(255, 159, 28, 0.08); }

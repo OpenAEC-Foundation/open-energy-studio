@@ -10,9 +10,9 @@
  */
 
 /** Colours of src/styles/tokens.css. */
-const FORGE_900 = '#2A2A32';
-const FORGE_975 = '#1F1F25';
-const AMBER_500 = '#F59E0B';
+const FORGE_900 = '#1C1917';
+const FORGE_975 = '#1C1917';
+const AMBER_500 = '#F08C0A';
 const AMBER_600 = '#D97706';
 const AMBER_700 = '#B45309';
 
@@ -21,13 +21,13 @@ const BRAND_CSS = `
 .pdf-brand h1, .pdf-brand h2, .pdf-brand h3, .pdf-brand h4 { font-family: SpaceGrotesk, Inter, sans-serif !important; color: ${FORGE_900} !important; }
 .pdf-brand h1, .pdf-brand h2 { border-bottom: 3px solid ${AMBER_500} !important; padding-bottom: 4px !important; }
 .pdf-brand h3 { border-bottom: 1px solid ${AMBER_500} !important; }
-.pdf-brand th { background: #FEF3C7 !important; color: ${FORGE_900} !important; border-bottom: 1px solid ${AMBER_600} !important; }
+.pdf-brand th { background: #FAF4EA !important; color: ${FORGE_900} !important; border-bottom: 1px solid ${AMBER_600} !important; }
 .pdf-brand a { color: ${AMBER_700} !important; }
 .pdf-brand-band { display: flex; align-items: center; gap: 10px; background: ${FORGE_900}; color: #ffffff; padding: 10px 14px;
   border-radius: 6px; margin: 0 0 16px; font-family: SpaceGrotesk, Inter, sans-serif; }
 .pdf-brand-band i { display: inline-block; width: 20px; height: 20px; border-radius: 5px; background: ${AMBER_500}; }
 .pdf-brand-band b { font-size: 14px; font-weight: 700; }
-.pdf-brand-band span { margin-left: auto; font-size: 11px; color: #D4D4D8; font-family: Inter, sans-serif; }
+.pdf-brand-band span { margin-left: auto; font-size: 11px; color: #EDE4D8; font-family: Inter, sans-serif; }
 `;
 
 const MARGIN_PT = 36;

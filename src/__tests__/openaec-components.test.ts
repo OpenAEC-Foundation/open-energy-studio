@@ -96,7 +96,7 @@ describe('PropertiesPanel', () => {
   });
 
   it('uses amber color for header', () => {
-    expect(css).toMatch(/\.properties-panel-header[^}]*color:\s*var\(--accent\)/s);
+    expect(css).toMatch(/\.properties-panel-header[^}]*color:\s*var\(--theme-accent-tint\)/s);
   });
 });
 
@@ -110,7 +110,7 @@ describe('PreviewPanel', () => {
   });
 
   it('uses amber color for header', () => {
-    expect(css).toMatch(/\.preview-panel-header[^}]*color:\s*var\(--accent\)/s);
+    expect(css).toMatch(/\.preview-panel-header[^}]*color:\s*var\(--theme-accent-tint\)/s);
   });
 
   it('uses pill radius for BENG badges', () => {
@@ -122,7 +122,7 @@ describe('PreviewPanel', () => {
   });
 
   it('uses amber for section titles', () => {
-    expect(css).toMatch(/\.preview-section-title[^}]*color:\s*var\(--accent\)/s);
+    expect(css).toMatch(/\.preview-section-title[^}]*color:\s*var\(--theme-accent-tint\)/s);
   });
 });
 
@@ -172,7 +172,7 @@ describe('ReportView', () => {
   });
 
   it('uses gradient accent strip on header border', () => {
-    expect(css).toMatch(/border-image:\s*linear-gradient\(90deg,\s*#D97706.*#F59E0B.*#EA580C/i);
+    expect(css).toMatch(/border-image:\s*linear-gradient\(90deg,\s*#F08C0A.*#FF9F1C.*#D97706/i);
   });
 
   it('has white background for report content', () => {
@@ -194,7 +194,7 @@ describe('EnvelopeView', () => {
   });
 
   it('uses amber for section h4', () => {
-    expect(css).toMatch(/\.envelope-section h4[^}]*color:\s*var\(--accent\)/s);
+    expect(css).toMatch(/\.envelope-section h4[^}]*color:\s*var\(--theme-accent-tint\)/s);
   });
 });
 
@@ -233,7 +233,7 @@ describe('SettingsDialog', () => {
   });
 
   it('uses amber for section titles', () => {
-    expect(css).toMatch(/\.settings-section-title[^}]*color:\s*var\(--accent\)/s);
+    expect(css).toMatch(/\.settings-section-title[^}]*color:\s*var\(--theme-accent-tint\)/s);
   });
 
   it('uses border-radius 4px for tables', () => {

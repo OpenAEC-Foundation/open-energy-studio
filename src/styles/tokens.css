@@ -3,7 +3,7 @@
    Bron: docs/ui-redesign/ontwerp.md §5.1. Wordt vóór index.css geladen, zodat
    de oude variabelen (--accent, --accent-subtle …) daar hun waarde houden.
    Laag 1: primitieven  ·  Laag 2: semantische rollen  ·  Laag 3: componenten
-   De OpenAEC-merkwaarden (#D97706, #36363E, #2A2A32, #FAFAF9 …) blijven
+   De OpenAEC-merkwaarden (#F08C0A, #1C1917, #FAF4EA, #EDE4D8 …) blijven
    ongewijzigd: de bestaande tests pinnen ze, de rollen verwijzen ernaar.
    Nieuwe rollen hebben eigen namen (--surface-*, --fg-*, --line-*, --ok/--warn/
    --error/--info, --viz-*, --fs-*, --space-*), zodat ze de oude variabelen
@@ -12,26 +12,26 @@
 
 :root {
   /* ── Laag 1 · primitieven ───────────────────────────── */
-  --forge-975: #1F1F25;
-  --forge-950: #25252C;
-  --forge-900: #2A2A32;   /* Night Build */
-  --forge-850: #303038;
-  --forge-800: #36363E;   /* Deep Forge */
-  --forge-750: #3E3E46;
-  --forge-700: #4A4A52;
-  --forge-600: #52525A;
+  --forge-975: #1C1917;
+  --forge-950: #171412;
+  --forge-900: #171412;   /* Night Build */
+  --forge-850: #1F1B19;
+  --forge-800: #1C1917;   /* Deep Forge */
+  --forge-750: #262220;
+  --forge-700: #3F3934;
+  --forge-600: #5A524B;
   --stone-500: #71717A;
-  --stone-400: #A1A1AA;   /* Scaffold Gray */
+  --stone-400: #ABA298;   /* Scaffold Gray */
   --stone-300: #D6D3D1;
   --stone-200: #E7E5E4;
   --stone-100: #F5F5F4;   /* Concrete */
-  --stone-50:  #FAFAF9;   /* Blueprint White */
+  --stone-50:  #EDE4D8;   /* Blueprint White */
   --white:     #FFFFFF;
 
   --amber-700: #B45309;
-  --amber-600: #D97706;   /* Construction Amber */
-  --amber-500: #F59E0B;   /* Warm Gold */
-  --orange-600: #EA580C;  /* Signal Orange */
+  --amber-600: #F08C0A;   /* Construction Amber */
+  --amber-500: #FF9F1C;   /* Warm Gold */
+  --orange-600: #FF9F1C;  /* Signal Orange */
 
   --green-600: #16A34A;
   --red-600:   #DC2626;
@@ -100,7 +100,7 @@
   --surface-raised: var(--forge-750);    /* popovers, hover-rijen, side sheet */
   --surface-sunken: var(--forge-950);    /* invoervelden, codeblokken */
   --surface-hover: rgba(255, 255, 255, 0.045);
-  --surface-selected: rgba(217, 119, 6, 0.12);
+  --surface-selected: rgba(240, 140, 10, 0.12);
   --surface-paper: var(--white);         /* rapportvoorbeeld */
 
   --line-subtle: rgba(255, 255, 255, 0.06);
@@ -115,9 +115,13 @@
   --fg-on-accent: var(--forge-975);     /*  5,2:1 op amber */
 
   --accent: var(--amber-600);
+
+  --theme-accent-text: #1C1917;
+
+  --theme-accent-tint: #FFB547;
   --accent-hover: var(--orange-600);
   --accent-text: #F0A43A;                /* amber als tekst op donker: 7,0:1 */
-  --accent-subtle: rgba(217, 119, 6, 0.14);
+  --accent-subtle: rgba(240, 140, 10, 0.14);
   --focus-ring: 0 0 0 2px var(--forge-900), 0 0 0 4px var(--amber-500);
 
   /* status: vlak (achtergrond), lijn, tekst — altijd met icoon + label */
@@ -158,12 +162,12 @@
 [data-theme="light"] {
   color-scheme: light;
   --surface-chrome: var(--stone-100);
-  --surface-canvas: #F1F0EE;
+  --surface-canvas: #FAF4EA;
   --surface-card: var(--white);
   --surface-raised: var(--white);
-  --surface-sunken: var(--stone-50);
+  --surface-sunken: var(--white);
   --surface-hover: rgba(0, 0, 0, 0.035);
-  --surface-selected: rgba(217, 119, 6, 0.10);
+  --surface-selected: rgba(240, 140, 10, 0.10);
   --surface-paper: var(--white);
 
   --line-subtle: #ECEAE7;
@@ -172,15 +176,19 @@
   --line-control: #8A847E;              /* rand van invoervelden: 3:1 op wit en canvas */
 
   --fg-1: var(--forge-800);
-  --fg-2: #57534E;                      /* 6,7:1 op canvas */
+  --fg-2: #5C534B;                      /* 6,7:1 op canvas */
   --fg-3: #6B6560;                      /* 5,0:1 op canvas */
   --fg-disabled: var(--stone-400);
   --fg-on-accent: var(--forge-975);     /* wit op amber haalt maar 3,2:1 */
 
   --accent: var(--amber-600);
+
+  --theme-accent-text: #1C1917;
+
+  --theme-accent-tint: #B45309;
   --accent-hover: var(--orange-600);
   --accent-text: #92400E;               /* F10: 6,5:1 op canvas (amber-700 haalde 4,4:1) */
-  --accent-subtle: rgba(217, 119, 6, 0.10);
+  --accent-subtle: rgba(240, 140, 10, 0.10);
   --focus-ring: 0 0 0 2px var(--white), 0 0 0 4px var(--amber-600);
 
   --ok: #15803D;                        /* F10: 4,4:1 op canvas (green-600 haalde 2,9:1) */
@@ -195,7 +203,7 @@
   --info: #2A78D6;
   --info-text: #1F63B8;
   --info-subtle: #EAF2FC;
-  --unverified: #6D4FD8;
+  --unverified: #5F40CC;
   --unverified-subtle: #F0ECFD;
 
   --viz-heating: #EB6834;
@@ -239,6 +247,10 @@
   --fg-on-accent: #000000;
 
   --accent: #FFFF00;
+
+  --theme-accent-text: #000000;
+
+  --theme-accent-tint: #FFFF00;
   --accent-hover: #FFCC00;
   --accent-text: #FFFF00;
   --accent-subtle: rgba(255, 255, 0, 0.15);

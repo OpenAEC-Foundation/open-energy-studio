@@ -24,9 +24,9 @@ type SettingsTab = 'general' | 'calculation' | 'about';
 type Theme = 'system' | 'light' | 'dark' | 'highContrast';
 
 const THEMES: { value: Theme; labelKey: string; swatches: string[] }[] = [
-  { value: 'system', labelKey: 'theme.system', swatches: ['#36363E', '#2A2A32', '#D97706', '#FAFAF9'] },
-  { value: 'dark', labelKey: 'theme.dark', swatches: ['#2A2A32', '#36363E', '#D97706', '#FAFAF9'] },
-  { value: 'light', labelKey: 'theme.light', swatches: ['#FAFAF9', '#F5F5F4', '#D97706', '#36363E'] },
+  { value: 'system', labelKey: 'theme.system', swatches: ['#1C1917', '#171412', '#F08C0A', '#EDE4D8'] },
+  { value: 'dark', labelKey: 'theme.dark', swatches: ['#171412', '#1C1917', '#F08C0A', '#EDE4D8'] },
+  { value: 'light', labelKey: 'theme.light', swatches: ['#FAF4EA', '#F3EADB', '#F08C0A', '#1C1917'] },
   { value: 'highContrast', labelKey: 'theme.highContrast', swatches: ['#000000', '#0a0a0a', '#ffff00', '#ffffff'] },
 ];
 

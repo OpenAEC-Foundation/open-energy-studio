@@ -25,28 +25,28 @@ beforeEach(() => {
 
 describe('OpenAEC Color Tokens', () => {
   describe('Dark theme (default :root)', () => {
-    it('defines Construction Amber as accent', () => {
-      expect(css).toMatch(/--accent:\s*#D97706/i);
+    it('defines orange as accent', () => {
+      expect(css).toMatch(/--accent:\s*#F08C0A/i);
     });
 
-    it('defines Signal Orange as accent-hover', () => {
-      expect(css).toMatch(/--accent-hover:\s*#EA580C/i);
+    it('defines light orange as accent-hover', () => {
+      expect(css).toMatch(/--accent-hover:\s*#FF9F1C/i);
     });
 
-    it('defines Deep Forge as bg-primary', () => {
-      expect(css).toMatch(/--bg-primary:\s*#36363E/i);
+    it('defines black as bg-primary', () => {
+      expect(css).toMatch(/--bg-primary:\s*#1C1917/i);
     });
 
-    it('defines Night Build as bg-dark', () => {
-      expect(css).toMatch(/--bg-dark:\s*#2A2A32/i);
+    it('defines deep black as bg-dark', () => {
+      expect(css).toMatch(/--bg-dark:\s*#171412/i);
     });
 
-    it('defines Blueprint White as text-primary', () => {
-      expect(css).toMatch(/--text-primary:\s*#FAFAF9/i);
+    it('defines warm white as text-primary', () => {
+      expect(css).toMatch(/--text-primary:\s*#EDE4D8/i);
     });
 
-    it('defines Scaffold Gray as text-secondary', () => {
-      expect(css).toMatch(/--text-secondary:\s*#A1A1AA/i);
+    it('defines warm gray as text-secondary', () => {
+      expect(css).toMatch(/--text-secondary:\s*#ABA298/i);
     });
 
     it('defines Warm Gold as warning', () => {
@@ -75,35 +75,35 @@ describe('OpenAEC Color Tokens', () => {
   });
 
   describe('Light theme', () => {
-    it('uses Blueprint White (#FAFAF9) as bg-primary', () => {
+    it('uses sand (#FAF4EA) as bg-primary', () => {
       // Extract light theme block
       const lightBlock = css.match(/\[data-theme="light"\]\s*\{([^}]+)\}/s)?.[1] || '';
-      expect(lightBlock).toMatch(/--bg-primary:\s*#FAFAF9/i);
+      expect(lightBlock).toMatch(/--bg-primary:\s*#FAF4EA/i);
     });
 
-    it('uses Concrete (#F5F5F4) as bg-secondary', () => {
+    it('uses sand (#FAF4EA) as bg-secondary', () => {
       const lightBlock = css.match(/\[data-theme="light"\]\s*\{([^}]+)\}/s)?.[1] || '';
-      expect(lightBlock).toMatch(/--bg-secondary:\s*#F5F5F4/i);
+      expect(lightBlock).toMatch(/--bg-secondary:\s*#FAF4EA/i);
     });
 
-    it('uses Deep Forge (#36363E) as text-primary', () => {
+    it('uses black (#1C1917) as text-primary', () => {
       const lightBlock = css.match(/\[data-theme="light"\]\s*\{([^}]+)\}/s)?.[1] || '';
-      expect(lightBlock).toMatch(/--text-primary:\s*#36363E/i);
+      expect(lightBlock).toMatch(/--text-primary:\s*#1C1917/i);
     });
 
-    it('uses Construction Amber as accent', () => {
+    it('uses orange as accent', () => {
       const lightBlock = css.match(/\[data-theme="light"\]\s*\{([^}]+)\}/s)?.[1] || '';
-      expect(lightBlock).toMatch(/--accent:\s*#D97706/i);
+      expect(lightBlock).toMatch(/--accent:\s*#F08C0A/i);
     });
   });
 
   describe('Color rules', () => {
-    it('never uses amber (#D97706) as a background fill in index.css', () => {
+    it('never uses orange (#F08C0A) as a background fill in index.css', () => {
       // Amber should only be used for accents, never as bg-primary/bg-secondary/bg-dark
       const rootBlock = css.match(/:root[^{]*\{([^}]+)\}/s)?.[1] || '';
-      expect(rootBlock).not.toMatch(/--bg-primary:\s*#D97706/i);
-      expect(rootBlock).not.toMatch(/--bg-secondary:\s*#D97706/i);
-      expect(rootBlock).not.toMatch(/--bg-dark:\s*#D97706/i);
+      expect(rootBlock).not.toMatch(/--bg-primary:\s*#F08C0A/i);
+      expect(rootBlock).not.toMatch(/--bg-secondary:\s*#F08C0A/i);
+      expect(rootBlock).not.toMatch(/--bg-dark:\s*#F08C0A/i);
     });
   });
 });
@@ -115,16 +115,16 @@ function loadTokens(): string {
 }
 
 describe('Shell tokens (tokens.css)', () => {
-  it('keeps Construction Amber as the accent in dark and light', () => {
+  it('keeps orange as the accent in dark and light', () => {
     const tokens = loadTokens();
-    expect(tokens).toMatch(/--amber-600:\s*#D97706/i);
+    expect(tokens).toMatch(/--amber-600:\s*#F08C0A/i);
     expect(tokens).toMatch(/--accent:\s*var\(--amber-600\)/);
   });
 
   it('uses an amber-tinted selection and accent-subtle', () => {
     const tokens = loadTokens();
-    expect(tokens).toMatch(/--surface-selected:\s*rgba\(217,\s*119,\s*6/i);
-    expect(tokens).toMatch(/--accent-subtle:\s*rgba\(217,\s*119,\s*6/i);
+    expect(tokens).toMatch(/--surface-selected:\s*rgba\(240,\s*140,\s*10/i);
+    expect(tokens).toMatch(/--accent-subtle:\s*rgba\(240,\s*140,\s*10/i);
   });
 
   it('draws the focus ring in amber', () => {
@@ -167,8 +167,8 @@ describe('Button Styles', () => {
     expect(css).toMatch(/\.btn-primary\s*\{[^}]*background:\s*var\(--accent\)/s);
   });
 
-  it('defines btn-primary with white text', () => {
-    expect(css).toMatch(/\.btn-primary\s*\{[^}]*color:\s*white/s);
+  it('defines btn-primary with black text', () => {
+    expect(css).toMatch(/\.btn-primary\s*\{[^}]*color:\s*var\(--theme-accent-text\)/s);
   });
 
   it('defines font-weight 600 for buttons (Inter Semi-Bold)', () => {

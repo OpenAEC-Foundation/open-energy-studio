@@ -164,7 +164,7 @@
   flex: 1;
   overflow: auto;
   padding: 24px;
-  background: var(--bg-dark, #1a1a2e);
+  background: var(--bg-dark, #171412);
   position: relative;
 }
 
